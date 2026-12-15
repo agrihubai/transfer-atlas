@@ -1,6 +1,6 @@
 # What is still open, and what would close it
 
-Generated from `data/atlas_v3.json` on 30 November 2026 by `scripts/write_gaps.py`. Do not edit by hand — rerun the script.
+Generated from `data/atlas_v3.json` on 15 December 2026 by `scripts/write_gaps.py`. Do not edit by hand — rerun the script.
 
 State: **22 verified, 10 partial, 0 unverified** of 32 entries.
 

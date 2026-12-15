@@ -49,8 +49,8 @@
     "partial": 10,
     "unverified": 0,
     "conflicted": 0,
-    "last_verified": "2026-11-30",
-    "genes_with_accession": 46
+    "last_verified": "2026-12-15",
+    "genes_with_accession": 0
   },
   "entries": [
     {
@@ -109,9 +109,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001246898.2",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -172,9 +170,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001246846.3",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -204,7 +200,7 @@
         "status": "verified",
         "genes_resolved": "2/2",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:100147723",
@@ -328,9 +324,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001366114.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -373,7 +367,7 @@
             "pubmed_doi": "10.1038/s41477-022-01154-6"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:101256596"
@@ -470,9 +464,7 @@
               "found": false,
               "query": "SlTOM1a[tiab] AND ToBRFV resistance[tiab]"
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_010317583.4",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -505,9 +497,7 @@
               "found": false,
               "query": "SlTOM3[tiab] AND ToBRFV resistance[tiab]"
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001247167.2",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -550,7 +540,7 @@
             "pubmed_doi": "10.1111/mpp.13227"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:778313",
@@ -668,9 +658,7 @@
               "found": false,
               "query": "SlPelo[tiab] AND TYLCV resistance[tiab]"
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001279230.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -725,7 +713,7 @@
             "pubmed_doi": "10.3390/ijms22041878"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:101251671"
@@ -836,9 +824,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001247885.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -868,7 +854,7 @@
         "status": "verified",
         "genes_resolved": "1/1",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:778228"
@@ -959,9 +945,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001246911.4",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -991,7 +975,7 @@
         "status": "verified",
         "genes_resolved": "1/1",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:100736526"
@@ -1072,7 +1056,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -1112,9 +1096,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001321052.2",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -1182,9 +1164,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001247045.2",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -1215,9 +1195,7 @@
               "found": false,
               "query": "SlYABBY2b[tiab] AND Compact / dwarf architecture for vertical farming & early harvest[tiab]"
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001247461.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -1236,7 +1214,7 @@
               "found": false,
               "query": "SlYTH2[tiab] AND Compact / dwarf architecture for vertical farming & early harvest[tiab]"
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -1266,7 +1244,7 @@
         "status": "partial",
         "genes_resolved": "3/5",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:100191118",
@@ -1400,9 +1378,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001278959.4",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -1464,9 +1440,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_010327794.3",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -1528,9 +1502,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_019212166.3",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -1560,7 +1532,7 @@
         "status": "verified",
         "genes_resolved": "3/3",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:100301945",
@@ -1667,9 +1639,7 @@
               "found": false,
               "query": "FW2.2[tiab] AND Fruit size & pericarp thickness[tiab]"
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001321132.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -1698,7 +1668,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -1727,7 +1697,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -1757,7 +1727,7 @@
         "status": "partial",
         "genes_resolved": "1/3",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:101245309"
@@ -1887,9 +1857,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001365026.2",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -1933,9 +1901,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001247092.2",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -1979,9 +1945,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001247938.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -2024,7 +1988,7 @@
             "pubmed_doi": "10.1038/nbt.3602"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:101254471",
@@ -2122,9 +2086,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001324769.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -2164,9 +2126,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001324769.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -2196,7 +2156,7 @@
         "status": "verified",
         "genes_resolved": "2/2",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:107859694"
@@ -2272,9 +2232,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_016699433.2",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -2304,7 +2262,7 @@
         "status": "verified",
         "genes_resolved": "1/1",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:107854420"
@@ -2379,9 +2337,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001324970.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -2425,9 +2381,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001324702.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -2457,7 +2411,7 @@
         "status": "verified",
         "genes_resolved": "2/2",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:107853558",
@@ -2541,9 +2495,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_047412053.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -2585,9 +2537,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_047398670.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -2630,7 +2580,7 @@
             "pubmed_doi": "10.1371/journal.pone.0070723"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:107848305",
@@ -2711,7 +2661,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -2744,7 +2694,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -2791,7 +2741,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -2834,7 +2784,7 @@
             "pubmed_doi": "10.1126/science.1259215"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "GenBank:KM655851",
@@ -3007,7 +2957,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -3036,7 +2986,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -3055,7 +3005,7 @@
               "found": false,
               "query": "CsMLO11[tiab] AND Powdery mildew resistance[tiab]"
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -3085,7 +3035,7 @@
         "status": "partial",
         "genes_resolved": "0/3",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [],
         "pmids": [
@@ -3240,9 +3190,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001305700.2",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -3297,9 +3245,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_004142861.3",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -3349,7 +3295,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -3385,7 +3331,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -3415,7 +3361,7 @@
         "status": "partial",
         "genes_resolved": "2/4",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:101213522",
@@ -3576,9 +3522,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001297463.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -3624,9 +3568,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001328455.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -3660,7 +3602,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -3690,7 +3632,7 @@
         "status": "partial",
         "genes_resolved": "2/3",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:103491357",
@@ -3817,9 +3759,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_010666995.3",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -3899,7 +3839,7 @@
             "pubmed_doi": "10.3390/ijms24065660"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:100232870"
@@ -4119,9 +4059,16 @@
             },
             "pubmed": {
               "found": true,
-              "query": "Ren[Author] AND 2018[dp] AND ClTST2[tiab]",
-              "match_type": "author+year+gene",
+              "query": "ClTST2[tiab] AND Sugar accumulation[tiab]",
+              "match_type": "gene+trait topic search",
               "hits": [
+                {
+                  "pmid": "33570606",
+                  "title": "Evolutionary gain of oligosaccharide hydrolysis and sugar transport enhanced carbohydrate partitioning in sweet watermelon fruits.",
+                  "journal": "Plant Cell",
+                  "year": "2021",
+                  "doi": "10.1093/plcell/koab055"
+                },
                 {
                   "pmid": "29118248",
                   "title": "A Tonoplast Sugar Transporter Underlies a Sugar Accumulation QTL in Watermelon.",
@@ -4131,7 +4078,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -4174,19 +4121,22 @@
             "pubmed_doi": "10.1104/pp.17.01290"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "GenBank:KY367352.1"
         ],
         "pmids": [
+          "33570606",
           "29118248"
         ],
         "dois": [
+          "10.1093/plcell/koab055",
           "10.1104/pp.17.01290"
         ],
         "notes": [
-          "worth a look: locus Cla97C04G070940 is annotated 'LCYB', which this entry describes differently. Usually a naming difference; a wrong ID looks the same"
+          "worth a look: locus Cla97C04G070940 is annotated 'LCYB', which this entry describes differently. Usually a naming difference; a wrong ID looks the same",
+          "ClTST2: PMID 33570606 found by topic search, not by the cited author/year — citation not confirmed"
         ]
       },
       "correction": {
@@ -4303,7 +4253,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -4336,7 +4286,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -4369,7 +4319,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -4412,7 +4362,7 @@
             "pubmed_doi": "10.3389/fpls.2020.607161"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "GenBank:SMEL4_08g009050.1",
@@ -4509,7 +4459,7 @@
               "found": false,
               "query": "SmLOG1[tiab] AND Prickle-free calyx & stem[tiab]"
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -4552,7 +4502,7 @@
             "pubmed_doi": "10.1093/hr/uhae134"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "GenBank:SMEL4_06g011220.1"
@@ -4666,9 +4616,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_023903632.4",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -4704,7 +4652,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -4723,7 +4671,7 @@
               "found": false,
               "query": "LsRGL1[tiab] AND Delayed bolting[tiab]"
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -4752,7 +4700,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -4782,7 +4730,7 @@
         "status": "partial",
         "genes_resolved": "1/4",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:111907824"
@@ -4859,9 +4807,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_023903770.4",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -4904,7 +4850,7 @@
             "pubmed_doi": "10.1038/nbt.4202"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:111907963"
@@ -4985,9 +4931,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_009138981.3",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -5030,7 +4974,7 @@
             "pubmed_doi": "10.1007/s11103-012-9971-5"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:103861267"
@@ -5155,9 +5099,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_013750838.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -5189,7 +5131,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -5221,7 +5163,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -5253,7 +5195,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -5283,7 +5225,7 @@
         "status": "partial",
         "genes_resolved": "1/4",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:106313100"
@@ -5387,7 +5329,7 @@
               "found": false,
               "query": "DcRPGE1[tiab] AND Taproot carotenoid & beta-carotene accumulation[tiab]"
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -5406,7 +5348,7 @@
               "found": false,
               "query": "DcAPRR2[tiab] AND Taproot carotenoid & beta-carotene accumulation[tiab]"
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -5437,9 +5379,7 @@
               "found": false,
               "query": "DcPSY1[tiab] AND Taproot carotenoid & beta-carotene accumulation[tiab]"
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001329177.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -5470,9 +5410,7 @@
               "found": false,
               "query": "DcPSY2[tiab] AND Taproot carotenoid & beta-carotene accumulation[tiab]"
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_017386783.2",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -5503,9 +5441,7 @@
               "found": false,
               "query": "DcLCYB1[tiab] AND Taproot carotenoid & beta-carotene accumulation[tiab]"
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001329160.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -5535,7 +5471,7 @@
         "status": "partial",
         "genes_resolved": "3/5",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:108193045",
@@ -5615,7 +5551,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -5658,7 +5594,7 @@
             "pubmed_doi": "10.1104/pp.108.123273"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "GenBank:AB089203.1"
@@ -5744,9 +5680,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001247769.3",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -5787,9 +5721,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_069291846.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -5830,9 +5762,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XM_026031303.2",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -5883,9 +5813,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001247830.1",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -5926,9 +5854,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XR_742804.4",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -5971,7 +5897,7 @@
             "pubmed_doi": "10.1111/nph.17232"
           }
         ],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:101255223",
@@ -6086,9 +6012,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "XR_742804.4",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -6132,9 +6056,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001246851.3",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         },
         {
@@ -6178,9 +6100,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001247853.2",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -6210,7 +6130,7 @@
         "status": "verified",
         "genes_resolved": "3/3",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:100134914",
@@ -6303,6 +6223,13 @@
               "match_type": "gene+trait topic search",
               "hits": [
                 {
+                  "pmid": "43169274",
+                  "title": "Comparative gene regulatory network mapping of Brassicaceae members with differential drought tolerance.",
+                  "journal": "iScience",
+                  "year": "2026",
+                  "doi": "10.1016/j.isci.2026.118388"
+                },
+                {
                   "pmid": "42956402",
                   "title": "CLE25 peptide enhances drought tolerance in cotton (Gossypium hirsutum) by inducing abscisic acid biosynthesis.",
                   "journal": "Funct Plant Biol",
@@ -6329,19 +6256,10 @@
                   "journal": "Curr Biol",
                   "year": "2025",
                   "doi": "10.1016/j.cub.2025.10.037"
-                },
-                {
-                  "pmid": "41096694",
-                  "title": "Involvement of Ethylene in Adventitious Root Formation of Red-Stalked Rhubarb In Vitro.",
-                  "journal": "Int J Mol Sci",
-                  "year": "2025",
-                  "doi": "10.3390/ijms26199429"
                 }
               ]
             },
-            "checked_on": "2026-11-30",
-            "refseq_accession": "NM_001247588.3",
-            "refseq_link_type": "gene_nuccore_refseqrna"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -6371,19 +6289,19 @@
         "status": "partial",
         "genes_resolved": "1/1",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "NCBI:100136887"
         ],
         "pmids": [
-          "42956402"
+          "43169274"
         ],
         "dois": [
-          "10.1071/FP26189"
+          "10.1016/j.isci.2026.118388"
         ],
         "notes": [
-          "CYP707A1: PMID 42956402 found by topic search, not by the cited author/year — citation not confirmed"
+          "CYP707A1: PMID 43169274 found by topic search, not by the cited author/year — citation not confirmed"
         ]
       },
       "correction": {
@@ -6456,7 +6374,7 @@
                 }
               ]
             },
-            "checked_on": "2026-11-30"
+            "checked_on": "2026-12-15"
           }
         }
       ],
@@ -6486,7 +6404,7 @@
         "status": "partial",
         "genes_resolved": "1/1",
         "curated_references": [],
-        "verified_on": "2026-11-30",
+        "verified_on": "2026-12-15",
         "verified_by": "verify_genes.py (NCBI Gene + PubMed)",
         "gene_ids": [
           "GenBank:Cla97C02G049440"
